@@ -14,11 +14,6 @@
     <strong>Hongyu Wang</strong>
   </p>
   <p align="center">Dalian University of Technology</p>
-  <p align="center"><strong>Under review at IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</strong></p>
-</p>
-
-<p align="center">
-  <img src="./media/teaser.png" alt="teaser" width="60%">
 </p>
 
 > **The code will be released upon acceptance.**
